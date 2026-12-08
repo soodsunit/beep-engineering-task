@@ -1,0 +1,9 @@
+- City aliases failed on mixed case; lookup now uses casefold().
+- Experience ranges used the upper bound; parsing now takes the minimum.
+- Duplicate keys now ignore case, outer whitespace and city aliases.
+- Search filters by city, title and fresher eligibility; newest duplicate wins.
+- Added FastAPI GET /jobs and tests for filtering, ordering and HTTP responses.
+- Removed the incorrect last-number and case-sensitive key logic; no data removed.
+- Original tests unchanged; added pytest import-path configuration.
+- Kept the backend small; no database, frontend or authentication added.
+- AI assisted implementation; public hosting and hidden tests not verified.
